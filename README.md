@@ -27,17 +27,3 @@ A feature-rich Windows Forms (C#) application that combines **GDI+ Graphics** fo
 * **Graphics Library:** GDI+ (`System.Drawing`)
 * **Webcam Library:** *[Mention library here, e.g., AForge.NET or Native API]*
 * **IDE:** Visual Studio
-
----
-
-## 📸 Screenshots
-
-### 1. The Drawing Interface
-*(Upload a screenshot of your drawing tools here)*
-`![Drawing Mode](Docs/drawing-screenshot.png)`
-
-### 2. Webcam Capture Mode
-*(Upload a screenshot of the camera feed here)*
-`![Camera Mode](Docs/camera-screenshot.png)`
-
----
